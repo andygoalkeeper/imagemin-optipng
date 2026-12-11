@@ -25,7 +25,7 @@
 	"dependencies": {
 		"exec-buffer": "^3.0.0",
 		"is-png": "^2.0.0",
-		"optipng-bin": "https://github.com/andygoalkeeper/optipng-bin#3a5dbd954db9c46838906366f8b792493f944e56"
+		"optipng-bin": "https://github.com/andygoalkeeper/optipng-bin#f0f3d07489cd4b985bfddff3e9b2e63690a8af26"
 	},
 	"devDependencies": {
 		"ava": "^2.4.0",
